@@ -9,7 +9,7 @@ This diagram explains how the WiFi-Box connects drawing apps on different device
 ![Doodle3D diagram](https://cloud.githubusercontent.com/assets/156066/15449296/fa7fab0e-1f79-11e6-9c98-e4b48b0815d0.png)
 
 The Doodle3D WiFi-Box project consists of 3 sub-projects, each containing their own code, issues and documentation.
-* [print3d](https://github.com/Doodle3D/print3d): our 3D print server.
+* [print3d](https://github.com/Doodle3D/print3d): our 3D print server. ([wiki](https://github.com/Doodle3D/print3d/wiki))
 * [Doodle3D-firmware](https://github.com/Doodle3D/Doodle3D-firmware): our API to communicate with print3d and to configure the WiFi-Box.
 * [Doodle3D-client](https://github.com/Doodle3D/Doodle3D-client): our initial Doodle3D drawing app.
 
