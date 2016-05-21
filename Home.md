@@ -15,4 +15,4 @@ The Doodle3D WiFi-Box project consists of 3 sub-projects, each containing their 
 
 Those 3 repositories are build into an OpenWrt image which is flashed to the WiFi-Box.
 
-[test]
+[](test)
