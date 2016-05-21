@@ -13,3 +13,4 @@ The Doodle3D WiFi-Box project consists of 3 sub-projects, each containing their 
 * [Doodle3D-firmware](https://github.com/Doodle3D/Doodle3D-firmware): our API to communicate with print3d and to configure the WiFi-Box.
 * [Doodle3D-client](https://github.com/Doodle3D/Doodle3D-client): our initial Doodle3D drawing app.
 
+Those 3 repositories are build into an OpenWrt image which is flashed to the WiFi-Box.
