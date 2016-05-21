@@ -8,7 +8,7 @@ This image shows how the user's drawing is transformed to a 3D-print:
 This diagram explains how the WiFi-Box connects drawing apps on different devices over WiFi to 3D-printers through USB:
 ![Doodle3D diagram](https://cloud.githubusercontent.com/assets/156066/15449296/fa7fab0e-1f79-11e6-9c98-e4b48b0815d0.png)
 
-The Doodle3D WiFi-Box project consists of 3 sub-projects, each containing their own code and issue tracker.
+The Doodle3D WiFi-Box project consists of 3 sub-projects, each containing their own code, issues and documentation.
 * [print3d](https://github.com/Doodle3D/print3d): our 3D print server.
 * [Doodle3D-firmware](https://github.com/Doodle3D/Doodle3D-firmware): our API to communicate with print3d and to configure the WiFi-Box.
 * [Doodle3D-client](https://github.com/Doodle3D/Doodle3D-client): our initial Doodle3D drawing app.
