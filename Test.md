@@ -17,3 +17,5 @@ Always test:
   - FileManager             (chrome,   firefox,   safari,   ie,   ipad,   iphone,   chrome android,   android browser)
   - Photo Guide             (chrome,   firefox,   safari,   ie,   ipad,   iphone,   chrome android,   android browser)
 - Is the guide still correct? (press i button)
+
+Moved from: http://kladblok.planb.coop/p/doodle3d-test
