@@ -27,7 +27,7 @@
 			<li>
 				(When issues arise, fix issues)</li>
 			<li>
-				Update <a href="https://github.com/Doodle3D/doodle3d-firmware/blob/master/src/FIRMWARE-VERSION">version</a> &amp; <a href="https://github.com/Doodle3D/doodle3d-firmware/blob/master/ReleaseNotes.md">Releasenotes</a> for beta release</li>
+				Update <a href="https://github.com/Doodle3D/doodle3d-firmware/blob/develop/src/FIRMWARE-VERSION">version</a> &amp; <a href="https://github.com/Doodle3D/doodle3d-firmware/blob/develop/ReleaseNotes.md">Releasenotes</a> for beta release</li>
 			<li>
 				Build image</li>
 			<li>
