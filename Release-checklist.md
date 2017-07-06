@@ -64,7 +64,13 @@
 				Merge develop into master in the git repositories</li>
 			<li>
 				Add tags (<a href="https://help.github.com/articles/creating-releases/">by creating a release on github</a>) to git repo's. We follow <a href="http://semver.org/">SemVer rules</a>.<br />
-				Because a Doodle3D-WiFiBox release includes 3 repo's we tag them all, whether there where changes or not. This way we can check what version is included in images.</li>
+				Because a Doodle3D-WiFiBox release includes 3 repo's we tag them all, whether there where changes or not. This way we can check what version is included in images.
+<ol><li><a href="https://github.com/Doodle3D/doodle3d-firmware/releases">doodle3d-firmware/releases</a></li>
+<li><a href="https://github.com/Doodle3D/doodle3d-client/releases">doodle3d-client/releases</a></li>
+<li><a href="https://github.com/Doodle3D/print3d/releases">print3d/releases</a></li>
+</ol>
+
+</li>
 		</ol>
 	</li>
 	<li>
