@@ -29,7 +29,7 @@ When after testing the beta release is considered stable you can release the `st
     * (remove the suffix for example: 0.11.0-a becomes 0.11.0)
 * Update [ReleaseNotes.md](https://github.com/Doodle3D/doodle3d-firmware/blob/master/ReleaseNotes.md)
 * commit, merge (from `develop` to `master`) and sync all 3 repositories.
-* Follow the **upload**, **test** and **update** steps similar to releasing a beta but now for the stable.
+* Follow the **upload**, **test**, **update** and **publish** steps similar to releasing a beta but now for the stable.
 * Create a new release for each repo on github but use `master` as target. 
 
 * If any changes have been made to the API, make sure those changes are marked with the new version (e.g. 'introduced in v...') in the <a href="/api">API documenation</a>.</li>
