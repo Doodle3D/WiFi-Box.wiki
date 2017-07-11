@@ -7,15 +7,15 @@ Always test:
 - Creating custom access point
 - Joining existing network (client mode)
 - connect trough connect.doodle3d.com 
-- On multiple devices and browsers:
-  - **Overall layout**           (chrome,   firefox,   safari,   ie,   ipad,   iphone,   chrome android,   android browser) 
-  - **Drawing**                    (chrome,   firefox,   safari,   ie,   ipad,   iphone,   chrome android,   android browser)
-  - **Saving**                      (chrome,   firefox,   safari,   ie,   ipad,   iphone,   chrome android,   android browser)
-  - **Changing settings**    (chrome,   firefox,   safari,   ie,   ipad,   iphone,   chrome android,   android browser)
-  - **Printing**                     (chrome,   firefox,   safari,   ie,   ipad,   iphone,   chrome android,   android browser)
-  - **Stopping print**           (chrome,   firefox,   safari,   ie,   ipad,   iphone,   chrome android,   android browser)
-  - **FileManager**             (chrome,   firefox,   safari,   ie,   ipad,   iphone,   chrome android,   android browser)
-  - **Photo Guide**             (chrome,   firefox,   safari,   ie,   ipad,   iphone,   chrome android,   android browser)
-- **Is the guide still correct?** (press i button)
+- On multiple devices and browsers (chrome,   firefox,   safari,   ie,   ipad,   iphone,   chrome android,   android browser):
+    - Overall layout            
+    - Drawing
+    - Saving
+    - Changing settings
+    - Printing
+    - Stopping print
+    - FileManager
+    - Photo Guide
+    - Is the guide still correct? (press i button)
 
 Moved from: http://kladblok.planb.coop/p/doodle3d-test
