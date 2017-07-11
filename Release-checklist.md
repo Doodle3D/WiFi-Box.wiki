@@ -1,6 +1,6 @@
 # General steps
 
-* Check commits since previous release (tag) using Github's compare page [docs](https://help.github.com/articles/comparing-commits-across-time)
+* Check commits since previous release (tag) using Github's compare page ([docs](https://help.github.com/articles/comparing-commits-across-time))
 * List things that need testing (write down in <a href="https://github.com/Doodle3D/WiFi-Box/wiki/WiFi-Box-testing">WiFi-Box-testing</a>)
 * Update [FIRMWARE-VERSION](https://github.com/Doodle3D/doodle3d-firmware/blob/develop/src/FIRMWARE-VERSION) 
   * We follow [SemVer rules](http://semver.org)
