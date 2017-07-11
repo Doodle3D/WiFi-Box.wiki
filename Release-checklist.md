@@ -7,7 +7,7 @@
   * for beta versions we add a letter suffix to version like `0.11.0-a`
 * Update [ReleaseNotes.md](https://github.com/Doodle3D/doodle3d-firmware/blob/master/ReleaseNotes.md)
 
-# Steps for 'Beta' release
+# Steps for Beta release
 * Check the 3 repo's in the `customfeeds` folder (client, firmware, print3d). Make sure that:
     * You're in the right branch (beta's we release from **develop**, stable versions from **master**)
     * You have the latest commits
@@ -23,7 +23,7 @@
     * [doodle3d-client/releases](https://github.com/Doodle3D/doodle3d-client/releases)
     * [print3d/releases](https://github.com/Doodle3D/print3d/releases)
 
-# Stable release
+# Steps for Stable release
 When after testing the beta release is considered stable you can release the `stable` version.
 * Update [FIRMWARE-VERSION](https://github.com/Doodle3D/doodle3d-firmware/blob/develop/src/FIRMWARE-VERSION) 
     * (remove the suffix for example: 0.11.0-a becomes 0.11.0)
