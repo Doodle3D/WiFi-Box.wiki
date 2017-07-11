@@ -3,9 +3,9 @@
 		Check commits since previous release (tag) (using <a href="https://help.github.com/articles/comparing-commits-across-time/">Github's compare page</a>)
 		<ol>
 			<li>
-				List things that need testing (write down in <a href="http://kladblok.planb.coop/p/doodle3d-test">test etherpad</a>)</li>
+				List things that need testing (write down in <a href="https://github.com/Doodle3D/WiFi-Box/wiki/WiFi-Box-testing">WiFi-Box-testing</a>)</li>
 			<li>
-				Update changelog (<a href="https://github.com/Doodle3D/doodle3d-firmware/blob/master/ReleaseNotes.md">ReleaseNotes file</a>) (draft in <a href="http://kladblok.planb.coop/p/doodle3d-test">test etherpad</a>)</li>
+				Update changelog (<a href="https://github.com/Doodle3D/doodle3d-firmware/blob/master/ReleaseNotes.md">ReleaseNotes file</a>) (draft in <a href="https://github.com/Doodle3D/WiFi-Box/wiki/WiFi-Box-testing">WiFi-Box-testing</a>)</li>
 		</ol>
 	</li>
 	<li>
