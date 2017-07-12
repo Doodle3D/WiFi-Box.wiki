@@ -1,7 +1,7 @@
 While writing the changelog and going through the changes write down extra tests that should be done. 
 
 Always test: 
-- [ ] Do a clean install
+- Do a clean install
 - ssh in, reboot, ssh in (if it changed ssh key the image is probably to big)
 - connect trough access point
 - Creating custom access point
