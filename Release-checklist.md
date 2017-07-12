@@ -11,7 +11,7 @@
 * Check the 3 repo's in the `customfeeds` folder (client, firmware, print3d). Make sure that:
     * You're in the right branch (beta's we release from **develop**, stable versions from **master**)
     * You have the latest commits
-* Build image
+* Build image (`./Run.sh build`)
 * Install image on WiFi-Box using `scp`, `ssh` and `sysupgrade`
 * Perform basic tests (<a href="https://github.com/Doodle3D/WiFi-Box/wiki/WiFi-Box-testing">WiFi-Box-testing</a>)
 * When issues arise, fix them before continuing.
@@ -29,6 +29,7 @@ When after testing the beta release is considered stable you can release the `st
     * (remove the suffix for example: 0.11.0-a becomes 0.11.0)
 * Update [ReleaseNotes.md](https://github.com/Doodle3D/doodle3d-firmware/blob/master/ReleaseNotes.md)
 * commit, merge (from `develop` to `master`) and sync all 3 repositories.
+* `./Run.sh build` to create a new image with the stable version information.
 * Follow the **upload**, **test**, **update** and **publish** steps similar to releasing a beta but now for the stable.
 * Create a new release for each repo on github but use `master` as target. 
 
