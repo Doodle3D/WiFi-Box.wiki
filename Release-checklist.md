@@ -35,5 +35,5 @@ When after testing the beta release is considered stable you can release the `st
 
 * If any changes have been made to the API, make sure those changes are marked with the new version (e.g. 'introduced in v...') in the <a href="/api">API documenation</a>.</li>
 
-# Update flashing device
+## Update flashing device
 See: https://github.com/Doodle3D/openwrt-buildroot/blob/master/flashing-device/README.md#usage
