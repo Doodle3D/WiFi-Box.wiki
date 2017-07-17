@@ -37,7 +37,7 @@ When after testing the beta release is considered stable you can release the `st
 
 ## Moving factory files on our server
 The factory images are uploaded to the following folder.  
-`/domains/doodle3d.com/DEFAULT/updates/images`
+`/domains/doodle3d.com/DEFAULT/updates/images`  
 We usually move them to:  
 `/domains/Doodle3D-factory-images`
 
