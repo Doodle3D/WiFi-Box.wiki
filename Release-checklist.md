@@ -36,12 +36,10 @@ When after testing the beta release is considered stable you can release the `st
 * If any changes have been made to the API, make sure those changes are marked with the new version (e.g. 'introduced in v...') in the <a href="/api">API documenation</a>.</li>
 
 ## Moving factory files on our server
-The factory images are uploaded to`/domains/doodle3d.com/DEFAULT/updates/images`, we manually move those to `/domains/Doodle3D-factory-images`.
-1. fist item  
-    ```
-    mv /domains/doodle3d.com/DEFAULT/updates/images/doodle3d-wifibox-*-factory.bin /domains/Doodle3D-factory-images/
-    ```
-1. second item
+The factory images are uploaded to`/domains/doodle3d.com/DEFAULT/updates/images`, we manually move those to `/domains/Doodle3D-factory-images`. You can simply run the following on the server. 
+```
+mv /domains/doodle3d.com/DEFAULT/updates/images/doodle3d-wifibox-*-factory.bin /domains/Doodle3D-factory-images/
+```
 
 ## Update flashing device
 See: [flashing device readme](https://github.com/Doodle3D/openwrt-buildroot/blob/master/flashing-device/README.md#usage)
