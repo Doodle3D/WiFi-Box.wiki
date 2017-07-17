@@ -39,8 +39,9 @@ When after testing the beta release is considered stable you can release the `st
 The factory images are uploaded to`/domains/doodle3d.com/DEFAULT/updates/images`, we manually move those to `/domains/Doodle3D-factory-images`.
 1. fist item  
 
-      mv /domains/doodle3d.com/DEFAULT/updates/images/doodle3d-wifibox-*-factory.bin /domains/Doodle3D-factory-images/
-
+    ```
+    mv /domains/doodle3d.com/DEFAULT/updates/images/doodle3d-wifibox-*-factory.bin /domains/Doodle3D-factory-images/
+    ```
 1. second item
 
 ## Update flashing device
